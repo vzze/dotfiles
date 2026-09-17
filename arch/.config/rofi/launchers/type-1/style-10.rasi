@@ -2,21 +2,21 @@
  *
  * Author : Aditya Shakya (adi1090x)
  * Github : @adi1090x
- * 
+ *
  * Rofi Theme File
  * Rofi Version: 1.7.3
  **/
 
 /*****----- Configuration -----*****/
 configuration {
-	modi:                       "drun,run";
+    modi:                       "drun,run";
     show-icons:                 false;
     display-drun:               "";
     display-run:                "";
     display-filebrowser:        "";
     display-window:             "";
-	drun-display-format:        "{name}";
-	window-format:              "{w} · {c} · {t}";
+    drun-display-format:        "{name}";
+    window-format:              "{w} · {c} · {t}";
 }
 
 /*****----- Global Properties -----*****/
@@ -24,24 +24,24 @@ configuration {
 @import                          "shared/fonts.rasi"
 
 * {
-    border-colour:               var(selected);
+    border-colour:               rgba(31, 28, 33, 0.8);
     handle-colour:               var(foreground);
-    background-colour:           var(background);
+    background-colour:           rgba(31, 28, 33, 0.8);
     foreground-colour:           var(foreground);
-    alternate-background:        var(background-alt);
-    normal-background:           var(background);
+    alternate-background:        rgba(31, 28, 33, 0.0);
+    normal-background:           rgba(31, 28, 33, 0.0);
     normal-foreground:           var(foreground);
     urgent-background:           var(urgent);
     urgent-foreground:           var(background);
     active-background:           var(active);
     active-foreground:           var(background);
-    selected-normal-background:  var(selected);
-    selected-normal-foreground:  var(background);
+    selected-normal-background:  rgba(31, 28, 33, 0.0);
+    selected-normal-foreground:  #fcc0ff;
     selected-urgent-background:  var(active);
     selected-urgent-foreground:  var(background);
     selected-active-background:  var(urgent);
     selected-active-foreground:  var(background);
-    alternate-normal-background: var(background);
+    alternate-normal-background: rgba(31, 28, 33, 0.0);
     alternate-normal-foreground: var(foreground);
     alternate-urgent-background: var(urgent);
     alternate-urgent-foreground: var(background);
@@ -56,18 +56,18 @@ window {
     location:                    north;
     anchor:                      north;
     fullscreen:                  false;
-    width:                       100%;
+    width:                       1900px;
     x-offset:                    0px;
-    y-offset:                    0px;
+    y-offset:                    10px;
 
     children:                    [ horibox ];
 
     /* properties for all widgets */
     enabled:                     true;
     margin:                      0px;
-    padding:                     0px;
+    padding:                     2px;
     border:                      0px solid;
-    border-radius:               0px;
+    border-radius:               10px;
     border-color:                @border-colour;
     cursor:                      "default";
     /* Backgroud Colors */
@@ -85,10 +85,10 @@ window {
 /*****----- Horizontal Box -----*****/
 horibox {
     spacing:                     0px;
-    background-color:            @background-colour;
+    background-color:            rgba(31, 28, 33, 0.0);
     text-color:                  @foreground-colour;
     orientation:                 horizontal;
-    children:                    [ "prompt", "textbox-prompt-colon","entry", "listview" ];
+    children:                    [ "prompt", "textbox-prompt-colon", "entry", "listview" ];
 }
 
 /*****----- Main Box -----*****/
@@ -96,7 +96,7 @@ mainbox {
     enabled:                     true;
     spacing:                     20px;
     margin:                      0px;
-    padding:                     40px;
+    padding:                     0px;
     border:                      0px solid;
     border-radius:               0px 0px 0px 0px;
     border-color:                @border-colour;
@@ -109,9 +109,9 @@ inputbar {
     enabled:                     true;
     spacing:                     10px;
     margin:                      0px;
-    padding:                     8px;
+    padding:                     0px;
     border:                      0px solid;
-    border-radius:               4px;
+    border-radius:               0px;
     border-color:                @border-colour;
     background-color:            @alternate-background;
     text-color:                  @foreground-colour;
@@ -120,22 +120,25 @@ inputbar {
 
 prompt {
     enabled:                     true;
-    padding:                     10px;
+    padding:                     2px 8px 0px 8px;
+    vertical-align:              0.74;
     background-color:            inherit;
     text-color:                  inherit;
 }
 textbox-prompt-colon {
     enabled:                     true;
-    padding:                     10px 0px 10px 0px;
     expand:                      false;
+    padding:                     2px 8px 0px 8px;
     str:                         "::";
+    vertical-align:              0.5;
     background-color:            inherit;
     text-color:                  inherit;
 }
 entry {
     enabled:                     true;
-    padding:                     10px;
+    padding:                     2px 8px 0px 8px;
     expand:                      false;
+    vertical-align:              0.5;
     width:                       20em;
     background-color:            inherit;
     text-color:                  inherit;
@@ -180,7 +183,7 @@ listview {
     reverse:                     false;
     fixed-height:                true;
     fixed-columns:               true;
-    
+
     spacing:                     10px;
     margin:                      0px;
     padding:                     0px;
@@ -194,7 +197,7 @@ listview {
 scrollbar {
     handle-width:                5px ;
     handle-color:                @handle-colour;
-    border-radius:               8px;
+    border-radius:               0px;
     background-color:            @alternate-background;
 }
 
@@ -203,7 +206,7 @@ element {
     enabled:                     true;
     spacing:                     8px;
     margin:                      0px;
-    padding:                     10px 8px;
+    padding:                     2px 8px 0px 8px;
     border:                      0px solid;
     border-radius:               0px;
     border-color:                @border-colour;
@@ -269,15 +272,15 @@ mode-switcher{
     margin:                      0px;
     padding:                     0px;
     border:                      0px solid;
-    border-radius:               4px;
+    border-radius:               0px;
     border-color:                @border-colour;
     background-color:            @alternate-background;
     text-color:                  @foreground-colour;
 }
 button {
-    padding:                     8px;
+    padding:                     0px;
     border:                      0px solid;
-    border-radius:               4px;
+    border-radius:               0px;
     border-color:                @border-colour;
     background-color:            transparent;
     text-color:                  inherit;
@@ -300,7 +303,7 @@ message {
     text-color:                  @foreground-colour;
 }
 textbox {
-    padding:                     8px;
+    padding:                     0px;
     border:                      0px solid;
     border-radius:               0px;
     border-color:                @border-colour;

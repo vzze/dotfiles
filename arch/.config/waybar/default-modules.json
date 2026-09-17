@@ -1,0 +1,164 @@
+{
+    "layer": "bottom",
+    "exclusive": false,
+    "height": 24,
+    "width": 1900,
+    "spacing": 10,
+    "margin-top": 10,
+    "fixed-center": true,
+
+    "hyprland/window": {
+        "format": " <span style=\"italic\">{}</span> ",
+        "all-outputs" : false,
+        "offscreen-css" : false,
+        "rewrite": {
+            " <span style=\"italic\"></span> ": "<span style=\"italic\"> inactive </span>",
+            ".*Firefox.*": " Firefox "
+        }
+    },
+
+    "tray": { "spacing": 10, },
+
+    "clock": {
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "format-alt": "{:%Y-%m-%d}"
+    },
+
+    "clock#2": {
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "format": "{:%Y-%m-%d}",
+        "format-alt": "{:%H:%M}"
+    },
+
+    "cpu": {
+        "format": "cpu {usage}%",
+        "tooltip": false
+    },
+
+    "memory": {
+        "format": "mem {}%"
+    },
+
+    "temperature": {
+        // "thermal-zone": 2,
+        // "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+        "critical-threshold": 100,
+        "format": "hot {temperatureC}°C",
+    },
+
+    "network": {
+        // "interface": "wlp2*", // (Optional) To force the use of this interface
+        "format-wifi": "{essid} ({signalStrength}%)",
+        "format-ethernet": "{ipaddr}/{cidr}",
+        "tooltip-format": "{ifname} via {gwaddr}",
+        "format-linked": "{ifname} (No IP)",
+        "format-disconnected": "Disconnected",
+        "format-alt": "{ifname}: {ipaddr}/{cidr}"
+    },
+
+    "pulseaudio": {
+        // "scroll-step": 1, // %, can be a float
+        "format": "vol {volume}%",
+        "on-click": "pavucontrol"
+    },
+
+    "disk": {
+        "interval": 30,
+        "format": "{path} {percentage_used}% {used} / {total}",
+        "path": "/"
+    },
+
+    "disk#2": {
+        "interval": 30,
+        "format": "{path} {percentage_used}% {used} / {total}",
+        "path": "/home"
+    },
+
+    "user": {
+        "format": " {work_H} hours, {work_M} minutes ",
+        "open-on-click": false
+    },
+
+    "keyboard-state": {
+        "numlock": true,
+        "capslock": true,
+        "format": {
+            "numlock": "numlock",
+            "capslock": "caps "
+        }
+    },
+
+    "idle_inhibitor": {
+        "format": "{icon}",
+
+        "format-icons": {
+            "activated": "inhibited",
+            "deactivated": "feelin' sleepy"
+        },
+
+        "start-activated": true
+    },
+
+    "systemd-failed-units": {
+        "hide-on-ok": false, // Do not hide if there is zero failed units.
+        "format": " fucked {nr_failed} ",
+        "format-ok": " all quiet on the western front ",
+        "system": true, // Monitor failed systemwide units.
+        "user": false // Ignore failed user units.
+    },
+
+    "group/group-power": {
+        "orientation": "inherit",
+        "drawer": {
+            "transition-duration": 500,
+            "children-class": "group-power",
+            "transition-left-to-right": true,
+        },
+        "modules": [
+            "custom/power", // First element is the "group leader" and won't ever be hidden
+            "custom/padding",
+            "custom/sleepy",
+            "custom/padding",
+            "custom/quit",
+            "custom/padding",
+            "custom/lock",
+            "custom/padding",
+            "custom/reboot",
+        ]
+    },
+
+    "custom/padding": {
+        "format": "p",
+        "tooltip": false,
+    },
+
+    "custom/quit": {
+        "format": "logout",
+        "tooltip": false,
+        "on-click": "hyprshutdown -t 'Logging out...'"
+    },
+
+    "custom/lock": {
+        "format": "lock",
+        "tooltip": false,
+        "on-click": "hyprlock"
+    },
+
+    "custom/reboot": {
+        "format": "reboot",
+        "tooltip": false,
+        "on-click": "hyprshutdown -t 'Restarting...' --post-cmd 'reboot'"
+    },
+
+    "custom/sleepy": {
+        "format": "sleepy",
+        "tooltip": false,
+        "on-click": "systemctl suspend"
+    },
+
+    "custom/power": {
+        "format": "powuh",
+        "tooltip": false,
+        "on-click": "hyprshutdown -t 'Shutting down...' --post-cmd 'shutdown -P 0'"
+    }
+}

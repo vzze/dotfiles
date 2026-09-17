@@ -1,0 +1,22 @@
+font=Cartograph CF 10
+
+background-color=#1f1c21CC
+text-color=#e6e6e6
+
+progress-color=#fcc0ff
+
+border-size=0
+border-radius=10
+
+default-timeout=5000
+ignore-timeout=0
+
+margin=10
+outer-margin=34,0,0,0
+
+output=DP-3
+
+width=475
+
+max-icon-size=128
+icon-border-radius=10

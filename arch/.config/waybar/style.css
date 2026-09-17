@@ -1,0 +1,220 @@
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: Cartograph CF;
+    font-size: 13px;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+window#waybar { background-color: rgba(0, 0, 0, 0); }
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+.module {
+    color: #ffffff;
+    background-color: rgba(31, 28, 33, 0.8);
+    border-radius: 10px;
+}
+
+tooltip {
+    color: #ffffff;
+    background-color: rgba(31, 28, 33, 0.8);
+    border-radius: 10px;
+}
+
+#tray menu {
+    color: #ffffff;
+    background-color: rgba(31, 28, 33, 0.8);
+}
+
+button {
+    /* Use box-shadow instead of border so the text isn't offset */
+    box-shadow: inset 0 -3px transparent;
+    /* Avoid rounded borders under each button name */
+    border: none;
+    border-radius: 10px;
+}
+
+/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px #fcc0ff;
+}
+
+/* you can set a style on hover for any module like this */
+#pulseaudio:hover {
+    background-color: #000000;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: #fcc0ff;
+}
+
+#workspaces button:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#workspaces button.visible {
+    box-shadow: inset 0 -3px #edd5ff;
+}
+
+#workspaces button.focused, #workspaces button.active {
+    box-shadow: inset 0 -3px #fcc0ff;
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#mode {
+    box-shadow: inset 0 -3px #fcc0ff;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#tray,
+#mode,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#keyboard-state,
+#custom-power,
+#custom-quit,
+#custom-lock,
+#custom-sleepy,
+#custom-reboot,
+#mpd {
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+#custom-padding {
+    padding: 0 0px;
+    color: rgba(0, 0, 0, 0.0);
+    background-color: rgba(0, 0, 0, 0.0);
+}
+
+#window,
+#workspaces {
+    margin: 0 0px;
+}
+
+#power-profiles-daemon {}
+
+#power-profiles-daemon.performance {
+    color: #ff4f5f;
+}
+
+#power-profiles-daemon.balanced {
+    color: #ffffff;
+}
+
+#power-profiles-daemon.power-saver {
+    color: #87ffaf;
+}
+
+label:focus {
+    background-color: rgba(31, 28, 33, 0.8);
+}
+
+#disk {
+    background-color: rgba(31, 28, 33, 0.8);
+}
+
+#pulseaudio.muted {
+    color: rgba(31, 28, 33, 0.8);
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #eb4d4b;
+}
+
+#idle_inhibitor {
+    color: #fcc0ff
+}
+
+#idle_inhibitor.activated {
+    color: #ffffff
+}
+
+#mpd {
+    background-color: #66cc99;
+    color: #2a5c45;
+}
+
+#mpd.disconnected {
+    background-color: #f53c3c;
+}
+
+#mpd.stopped {
+    background-color: #90b1b1;
+}
+
+#mpd.paused {
+    background-color: #51a37a;
+}
+
+#language {
+    background: #00b093;
+    color: #740864;
+    padding: 0 5px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state > label {
+    padding: 0 0px;
+}
+
+#keyboard-state > label.locked {
+    color: #fcc0ff;
+}
+
+#scratchpad {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad.empty {
+    background-color: transparent;
+}
+
+#privacy {
+    color: #ffffff;
+    background-color: rgba(31, 28, 33, 0.8);
+    border-radius: 10px;
+}
+
+#privacy-item {
+    padding: 0 10px;
+}
+
+/**/
+/* #privacy-item.screenshare { */
+/*     background-color: #cf5700; */
+/* } */
+/**/
+/* #privacy-item.audio-in { */
+/*     background-color: #1ca000; */
+/* } */
+/**/
+/* #privacy-item.audio-out { */
+/*     background-color: #0069d4; */
+/* } */

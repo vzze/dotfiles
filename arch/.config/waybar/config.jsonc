@@ -1,0 +1,70 @@
+// -*- mode: jsonc -*-
+[
+    {
+        "output": ["DP-1"],
+
+        "include": [
+            "~/.config/waybar/default-modules.json",
+        ],
+
+        "modules-left": [
+            "hyprland/workspaces",
+            "hyprland/window"
+        ],
+
+        "modules-center": [
+            "pulseaudio",
+            "cpu",
+            "clock",
+            "memory",
+            "temperature"
+        ],
+
+        "modules-right": [
+            "systemd-failed-units",
+            "user"
+        ]
+    },
+    {
+        "output": ["DP-2"],
+
+        "include": [
+            "~/.config/waybar/default-modules.json",
+        ],
+
+        "modules-left": [
+            "hyprland/workspaces",
+            "idle_inhibitor"
+        ],
+
+        "modules-center": [
+            "clock"
+        ],
+
+        "modules-right": [
+            "disk",
+            "disk#2"
+        ]
+    },
+    {
+        "output": ["DP-3"],
+
+        "include": [
+            "~/.config/waybar/default-modules.json",
+        ],
+
+        "modules-left": [
+            "group/group-power",
+            "hyprland/workspaces"
+        ],
+
+        "modules-center": [
+            "clock#2"
+        ],
+
+        "modules-right": [
+            "network",
+            "tray"
+        ],
+    }
+]

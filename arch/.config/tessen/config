@@ -1,0 +1,2 @@
+dmenu_backend="rofi"
+rofi_config_file="/home/edi/.config/rofi/launchers/type-1/style-10.rasi"

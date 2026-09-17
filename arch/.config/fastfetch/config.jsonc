@@ -1,0 +1,124 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    {
+        "type": "os",
+        "key": "os      ",
+        "format": "windows 7"
+    },
+    {
+        "type": "host",
+        "key": "host    ",
+        "format": "potato battery"
+    },
+    {
+        "type": "kernel",
+        "key": "kernel  ",
+        "format": "cheese {release}"
+    },
+    {
+        "type": "uptime",
+        "key": "uptime  ",
+        "format": "{formatted} (please kill me father)"
+    },
+    {
+        "type": "packages",
+        "key": "slop    "
+    },
+    "break",
+    {
+        "type": "display",
+        "key": "display ",
+        "format": "{width}x{height} @ {refresh-rate}hz"
+    },
+    "break",
+    {
+        "type": "wm",
+        "key": "wm      ",
+        "format": "who"
+    },
+    {
+        "type": "theme",
+        "key": "theme   ",
+        "format": "gives"
+    },
+    {
+        "type": "icons",
+        "key": "icons   ",
+        "format": "a"
+    },
+    {
+        "type": "font",
+        "key": "font    ",
+        "format": "shit"
+    },
+    {
+        "type": "cursor",
+        "key": "cursor  ",
+        "format": "seriously"
+    },
+    "break",
+    {
+        "type": "terminal",
+        "key": "term    ",
+        "format": "neko {version}"
+    },
+    {
+        "type": "terminalfont",
+        "key": "swagger ",
+        "format": "Cartograph CF"
+    },
+    "break",
+    {
+        "type": "cpu",
+        "key": "toaster ",
+        "format": "{name}"
+    },
+    {
+        "type": "gpu",
+        "key": "blender ",
+        "format": "{name}"
+    },
+    {
+        "type": "memory",
+        "key": "brian   "
+    },
+    {
+        "type": "swap",
+        "key": "swap    ",
+        "format": "mentally disabled"
+    },
+    {
+        "type": "disk",
+        "key": "porn    "
+    },
+    "break",
+    {
+        "type": "localip",
+        "key": "ip      ",
+        "format": "{ipv4}"
+    },
+    {
+        "type": "locale",
+        "key": "locale  ",
+        "format": "ENGLISH"
+    },
+    "break",
+    "colors"
+  ],
+
+  "logo": {
+    "type": "kitty-icat",
+    "source": "~/.config/fastfetch/powy.gif",
+    "padding": {
+        "right": 0
+    }
+  },
+
+  "display": {
+      "color": {
+          "keys": "yellow",
+          "title": "yellow"
+      }
+  }
+}
