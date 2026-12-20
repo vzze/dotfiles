@@ -10,15 +10,29 @@ V.lsp.apply_custom_config = function(cfg, obj)
     end
 end
 
-V.lsp.setup_server = function(server, capabilities, bind_manager)
+V.lsp.setup_server = function(server, _, bind_manager)
     local cfg = {
-        on_attach = function(_ --[[client]] , bufnr)
+        on_attach = function(client, bufnr)
             bind_manager.add(V.mappings.lsp(bufnr))
+
+            -- help complete_CTRL-Y
+
+            local chars = {}; for i = 32, 126 do table.insert(chars, string.char(i)) end
+            client.server_capabilities.completionProvider.triggerCharacters = chars
+
+            vim.lsp.completion.enable(true, client.id, bufnr, {
+                autotrigger = true,
+                commit_characters = false,
+
+                convert = function(item)
+                    return {
+                        abbr = item.label:gsub("%b()", "")
+                    }
+                end
+            })
 
             -- client.server_capabilities.semanticTokensProvider = nil
         end,
-
-        capabilities = capabilities
     }
 
     if V.lsp.custom_configs[server] then

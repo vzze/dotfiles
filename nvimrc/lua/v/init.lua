@@ -18,7 +18,7 @@ V.init = function()
     end
 
     for key, value in pairs(V.opts) do
-        vim.opt[key] = value
+        vim.o[key] = value
     end
 
     for key, value in pairs(V.g) do
