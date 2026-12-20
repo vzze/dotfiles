@@ -1,6 +1,7 @@
 return {
     "loctvl842/monokai-pro.nvim",
     priority = 0,
+    version = "v2.1.1",
 
     config = function()
         require("monokai-pro").setup({
