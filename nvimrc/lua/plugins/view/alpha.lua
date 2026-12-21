@@ -4,7 +4,7 @@ return {
     config = function()
         local dashboard = require("alpha.themes.dashboard")
 
-        local art = V.art.reze
+        local art = V.art.vilt
 
         vim.api.nvim_create_autocmd("User", {
             pattern = "AlphaReady",
@@ -21,24 +21,13 @@ return {
         })
 
         if V.art.greeter.info then
-            local time = os.date("*t")
-
             local left   = "V1602 "
-            local middle = ""
+            local middle = "God's in his heaven; all's right with the world"
             local right
 
             right = "Plugins: " .. tostring(require("lazy").stats().count)
 
             local final  = ""
-
-            if time.hour < 10 then middle = middle .. "0" .. time.hour .. ":"
-            else middle = middle .. time.hour .. ":" end
-
-            if time.min < 10 then middle = middle .. "0" .. time.min .. ":"
-            else middle = middle .. time.min .. ":" end
-
-            if time.sec < 10 then middle = middle .. "0" .. time.sec
-            else middle = middle .. time.sec end
 
             final = middle .. final
 
