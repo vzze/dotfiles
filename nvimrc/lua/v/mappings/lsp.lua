@@ -24,6 +24,6 @@ V.mappings.lsp = function(buf)
             function()
                 vim.diagnostic.jump({ count = -1, float = true })
             end, desc = "Prev Diagnostic" , buffer = buf
-        }
+        },
     }
 end
