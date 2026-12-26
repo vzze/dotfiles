@@ -1,8 +1,11 @@
+@define-color primary-fg rgba(255, 255, 255, 1);
+@define-color primary-bg rgba(31, 28, 33, 0.8);
+
 * {
     /* `otf-font-awesome` is required to be installed for icons */
     font-family: Cartograph CF;
     font-size: 13px;
-    color: #ffffff;
+    color: @primary-fg;
     background-color: rgba(0, 0, 0, 0);
 }
 
@@ -13,20 +16,20 @@ window#waybar.hidden {
 }
 
 .module {
-    color: #ffffff;
-    background-color: rgba(31, 28, 33, 0.8);
+    color: @primary-fg;
+    background-color: @primary-bg;
     border-radius: 10px;
 }
 
 tooltip {
-    color: #ffffff;
-    background-color: rgba(31, 28, 33, 0.8);
+    color: @primary-fg;
+    background-color: @primary-bg;
     border-radius: 10px;
 }
 
 #tray menu {
-    color: #ffffff;
-    background-color: rgba(31, 28, 33, 0.8);
+    color: @primary-fg;
+    background-color: @primary-bg;
 }
 
 button {
@@ -98,7 +101,7 @@ button:hover {
 #custom-reboot,
 #mpd {
     padding: 0 10px;
-    color: #ffffff;
+    color: @primary-fg;
 }
 
 #custom-padding {
@@ -119,7 +122,7 @@ button:hover {
 }
 
 #power-profiles-daemon.balanced {
-    color: #ffffff;
+    color: @primary-fg;
 }
 
 #power-profiles-daemon.power-saver {
@@ -127,15 +130,15 @@ button:hover {
 }
 
 label:focus {
-    background-color: rgba(31, 28, 33, 0.8);
+    background-color: @primary-bg;
 }
 
 #disk {
-    background-color: rgba(31, 28, 33, 0.8);
+    background-color: @primary-bg;
 }
 
 #pulseaudio.muted {
-    color: rgba(31, 28, 33, 0.8);
+    color: @primary-bg;
 }
 
 #tray > .passive {
@@ -152,7 +155,7 @@ label:focus {
 }
 
 #idle_inhibitor.activated {
-    color: #ffffff
+    color: @primary-fg
 }
 
 #mpd {
@@ -197,8 +200,8 @@ label:focus {
 }
 
 #privacy {
-    color: #ffffff;
-    background-color: rgba(31, 28, 33, 0.8);
+    color: @primary-fg;
+    background-color: @primary-bg;
     border-radius: 10px;
 }
 

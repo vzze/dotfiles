@@ -4,6 +4,27 @@
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
+# fix dumbass kitty terminal go F yourself
+[ "$TERM" = "xterm-kitty" ] && alias ssh="kitty +kitten ssh"
+
+# long ass commands
+
+alias valgrindprofile="valgrind --tool=callgrind --dump-instr=yes --simulate-cache=yes --collect-jumps=yes"
+alias valgrindmassif="valgrind --tool=massif"
+alias valgrindleakcheck="valgrind --tool=memcheck --leak-check=full --error-exitcode=1"
+
+alias mesoncompile="cd build && meson compile && cd .."
+
+alias dummyxserver="Xephyr -br -ac -noreset -softCursor -screen 1920x1080 :8"
+
+alias safe-shutdown="hyprshutdown -t 'Shutting down...' --post-cmd 'shutdown -P 0'"
+alias safe-reboot="hyprshutdown -t 'Restarting...' --post-cmd 'reboot'"
+alias safe-sleep="systemctl suspend"
+alias safe-logout="hyprshutdown -t 'Logging out...'"
+alias safe-lock="hyprlock"
+
+alias titty="kitty . & disown"
+
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time Oh My Zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
@@ -102,9 +123,3 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
-#
-# Lines configured by zsh-newuser-install
-
-HISTFILE=~/.histfile
-HISTSIZE=1000
-SAVEHIST=9000
